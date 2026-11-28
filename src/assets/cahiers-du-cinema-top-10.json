@@ -6458,5 +6458,102 @@
     "genres": [
       "Drama"
     ]
+  },
+  {
+    "year": "2026",
+    "rank": "1",
+    "title": "A Man of His Time",
+    "tmdb_id": 1318864,
+    "genres": [
+      "History",
+      "Drama"
+    ]
+  },
+  {
+    "year": "2026",
+    "rank": "2",
+    "title": "Dao",
+    "tmdb_id": 1135582,
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "year": "2026",
+    "rank": "3",
+    "title": "La Gradiva",
+    "tmdb_id": 1154730,
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "year": "2025",
+    "rank": "4",
+    "title": "The Mastermind",
+    "tmdb_id": 1352624,
+    "genres": [
+      "Drama",
+      "Crime"
+    ]
+  },
+  {
+    "year": "2025",
+    "rank": "5",
+    "title": "Ella McCay",
+    "tmdb_id": 1206008,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "year": "2026",
+    "rank": "6",
+    "title": "Mary Magdalene",
+    "tmdb_id": 1660660,
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "year": "2026",
+    "rank": "7",
+    "title": "All of a Sudden",
+    "tmdb_id": 1476614,
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "year": "2026",
+    "rank": "8",
+    "title": "The Unknown",
+    "tmdb_id": 1182935,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Horror"
+    ]
+  },
+  {
+    "year": "2026",
+    "rank": "9",
+    "title": "Hope",
+    "tmdb_id": 1058424,
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Action"
+    ]
+  },
+  {
+    "year": "2026",
+    "rank": "10",
+    "title": "Thanks for Coming",
+    "tmdb_id": 1670563,
+    "genres": [
+      "Documentary"
+    ]
   }
 ]
